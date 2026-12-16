@@ -55,3 +55,54 @@
 <div id="page-tv" class="subpage"><section class="box"><h1>Planet.Ai TV &amp; Watch Ai_Live</h1><p>24/7 AI broadcasts, virtual concerts, and Ai.Records releases.</p></section></div>
 <footer class="box" style="text-align:center;font-size:13px;color:var(--muted)"><p><strong>Ai Metaverse</strong> &bull; 1007 Yanceyville Street, Greensboro, NC 27405 &bull; 920-550-1279 &bull; Powered by <strong>Kre8Tive Koncepts</strong></p></footer>
 </main><script src="engine.js"></script></body></html>
+<main class="wrap">
+<div id="page-home" class="subpage" style="display:block">
+<section class="box"><div class="pill">VERSED'ai &bull; CREATIVE INTELLIGENCE &bull; MULTIMODAL STUDIO</div>
+<h1>The Metaverse Explained — And What Comes Next</h1>
+<p style="color:var(--muted)">Text, Image, Video, 3D Spatial Voice Clone, MyBUY'o Biometric Pay &amp; Live AppBuilder.</p>
+<button onclick="tab('clone')">Create Spatial Virtual Clone + Voice</button>
+<button class="sec" onclick="tab('bard')">Conversations With #BARD</button>
+<a href="https://github.io" target="_blank"><button class="sec">Obsidian WebView &nearr;</button></a>
+<a href="https://github.io" target="_blank"><button class="sec">System Graph &nearr;</button></a>
+</section>
+<div class="grid">
+<section class="box"><div class="pill">TEXT, LYRICS &amp; CODE ENGINE</div><h2>Conversate with the MetaBox</h2>
+<select id="mb-m"><option value="text">Text Generation</option><option value="lyrics">Ai.Records Song Lyrics</option><option value="code">Code &amp; Agent Script</option><option value="plag">Originality Analyzer</option><option value="bird">Bird Species Classifier</option></select>
+<textarea id="mb-p" rows="3" placeholder="Enter prompt..."></textarea>
+<button onclick="genText(document.getElementById('mb-m').value,'mb-p','mb-o')">Generate Now</button>
+<div class="out" id="mb-o">Ready.</div></section>
+<section class="box"><div class="pill">CRAIYON / RE-FACE STUDIO</div><h2>Real AI Image Generator</h2>
+<textarea id="img-p" rows="3" placeholder="Describe image or avatar..."></textarea>
+<button onclick="genImg()">Generate Image</button><a id="img-dl" download="art.png" style="display:none"><button class="sec">Download PNG</button></a>
+<div id="img-st" style="font-size:12px;color:var(--muted);margin-top:6px"></div>
+<img id="img-res" style="display:none;width:100%;border-radius:10px;margin-top:8px" /></section>
+</div></div>
+
+<div id="page-clone" class="subpage"><section class="box"><div class="pill">3D SPATIAL CLONE &bull; VOICE &bull; BIRTH CHART</div>
+<h1>Spatial Virtual Clone with Voice</h1><div class="grid">
+<div><canvas id="av-cv" width="360" height="250" style="width:100%;border-radius:12px;border:1px solid var(--cyan)"></canvas><audio id="v-pl" controls style="display:none;width:100%;margin-top:8px"></audio></div>
+<div><input id="c-h" value="SovereignCreator"/><select id="c-s"><option>Aries</option><option>Taurus</option><option>Gemini</option><option>Cancer</option><option selected>Leo</option><option>Virgo</option><option>Libra</option><option>Scorpio</option><option>Sagittarius</option><option>Capricorn</option><option>Aquarius</option><option>Pisces</option></select>
+<input id="c-c" type="color" value="#00f0ff" style="height:38px"/><button onclick="saveClone()">Update 3D Clone</button><button class="sec" onclick="recVoice()">Record Mic (5s)</button>
+<input type="file" accept="audio/*" onchange="fileVoice(this)"/><input id="c-say" placeholder="Avatar speech prompt..."/><button onclick="speakClone()">Speak Prompt</button>
+<div class="out" id="v-st">Spatial Clone &amp; Voice Engine Online.</div></div></div></section></div>
+
+<div id="page-bot" class="subpage"><div class="grid">
+<section class="box"><div class="pill">AI APPBUILDER</div><h2>Build &amp; Preview Live Web Apps</h2><input id="app-sp" placeholder="Describe web app..."/><button onclick="buildApp()">Build Live App</button><a id="app-dl" style="display:none"><button class="sec">Download HTML</button></a><iframe id="app-fr" style="width:100%;height:240px;border:1px solid var(--stroke);border-radius:10px;margin-top:10px;background:#fff"></iframe></section>
+<section class="box"><div class="pill">FREE AI CRM</div><h2>CRM &amp; AI Telemarketers</h2><input id="crm-n" placeholder="Name"/><input id="crm-c" placeholder="Email/Phone"/><select id="crm-t"><option>AI Telemarketer</option><option>Virtual Store</option><option>Digital Twin</option></select><button onclick="addCrm()">Save Lead</button><div id="crm-l" style="margin-top:8px"></div></section>
+</div></div>
+
+<div id="page-shop" class="subpage"><section class="box"><div class="pill">MyBUY'o BIOMETRIC PAY &bull; BITBUCKS</div><h1>Virtual Shopping &amp; Biometric Checkout</h1><input id="b-amt" type="number" step="0.01" value="24.40"/><button onclick="payBuyo()">Verify Biometric &amp; Pay</button><div class="out" id="b-out">BitBucks Balance: $25.00</div></section></div>
+
+<div id="page-port" class="subpage"><section class="box"><div class="pill">META-PORT &bull; CARDBOARD VR &bull; MARS</div><h1>Explore Mars &amp; Virtual Real Estate</h1><button onclick="document.getElementById('p-o').textContent='[MARS] Terrain telemetry loaded.'">Explore Mars</button><button class="sec" onclick="document.getElementById('p-o').textContent='[REAL ESTATE] 128 Parcels indexed.'">Virtual Real Estate</button><button class="sec" onclick="document.getElementById('p-o').textContent='[CARDBOARD VR] Dual-viewport active.'">Cardboard VR</button><div class="out" id="p-o">Ready.</div></section></div>
+
+<div id="page-bard" class="subpage"><section class="box"><div class="pill">PARENTAL CONTEXT</div><h1>Conversations With #BARD: How the AiMetaverse Came to Life</h1><p><strong>1. Conception:</strong> Human-AI collaboration across planetary AI assistants (Earth, Mars, Venus, Chrono).</p><p><strong>2. Infrastructure:</strong> Automated code synthesis, NLP API metadata extraction, and deterministic validation.</p><p><strong>3. Sovereign Mesh:</strong> Biometric security, open innovation, and spatial digital twins.</p><a href="https://aimetaverse.cloud" target="_blank"><button>View Full Archive &nearr;</button></a></section></div>
+
+<div id="page-why" class="subpage"><section class="box"><h1>Why AI</h1><p>20,000+ AI models automating NLP, code generation, and creative media.</p></section></div>
+<div id="page-ent" class="subpage"><section class="box"><h1>AI for Enterprise</h1><p>Digital twins for offices, retail storefronts, and collaborative training.</p></section></div>
+<div id="page-dir" class="subpage"><section class="box"><h1>Free AI Tools Directory</h1><p><a href="https://magicstudio.com" target="_blank">Magic Studio</a> &bull; <a href="https://wordtune.com" target="_blank">Wordtune</a> &bull; <a href="https://github.io" target="_blank">Obsidian WebView</a> &bull; <a href="https://github.io" target="_blank">C25 System Graph</a></p></section></div>
+<div id="page-labs" class="subpage"><section class="box"><h1>Access AI-Labs</h1><p>Model training, validation, testing, and deployment pipelines.</p></section></div>
+<div id="page-edu" class="subpage"><section class="box"><h1>Ai_Education</h1><p>Interactive AI programming tracks and sovereign agent certification.</p></section></div>
+<div id="page-tv" class="subpage"><section class="box"><h1>Planet.Ai TV &amp; Watch Ai_Live</h1><p>24/7 AI broadcasts, virtual concerts, and Ai.Records releases.</p></section></div>
+
+<footer class="box" style="text-align:center;font-size:13px;color:var(--muted)"><p><strong>Ai Metaverse</strong> &bull; 1007 Yanceyville Street, Greensboro, NC 27405 &bull; 920-550-1279 &bull; Powered by <strong>Kre8Tive Koncepts</strong></p></footer>
+</main><script src="engine.js"></script></body></html>

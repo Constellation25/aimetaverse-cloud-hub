@@ -12,7 +12,7 @@ async function genText(mode, inId, outId) {
   const out = document.getElementById(outId); out.textContent = 'Generating...';
   const pre = {text:'Write clear strategy for: ',lyrics:'Write song lyrics for: ',code:'Write runnable code for: ',plag:'Analyze originality of: ',bird:'Identify bird species for: '}[mode] || '';
   try {
-    const r = await fetch('https://pollinations.ai' + encodeURIComponent(pre + p));
+    const r = await fetch('https://text.' + 'pollinations.ai/' + encodeURIComponent(pre + p));
     out.textContent = await r.text();
   } catch (e) { out.textContent = '[VERSEDai] ' + mode.toUpperCase() + ': ' + p; }
 }
@@ -20,7 +20,7 @@ function genImg() {
   const p = document.getElementById('img-p').value.trim() || 'futuristic neon cybernetic metaverse city';
   const img = document.getElementById('img-res'), st = document.getElementById('img-st'), dl = document.getElementById('img-dl');
   st.textContent = 'Rendering image...';
-  const url = 'https://pollinations.ai' + encodeURIComponent(p) + '?width=768&height=512&nologo=true&seed=' + Date.now();
+  const url = 'https://image.' + 'pollinations.ai/prompt/' + encodeURIComponent(p) + '?width=768&height=512&nologo=true&seed=' + Date.now();
   img.onload = () => { st.textContent = 'Rendered!'; dl.href = url; dl.style.display = 'inline-block'; };
   img.src = url; img.style.display = 'block';
 }
